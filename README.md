@@ -97,6 +97,23 @@ Get-FileHash .\LinkDrop-v0.3.0-Windows-x64.zip -Algorithm SHA256
 
 </details>
 
+## 自动发布 Windows 版
+
+在准备好发布的本地 `main` 分支上运行以下命令。请先提交本次功能改动，并确认工作区干净。
+
+```powershell
+npm version patch --no-git-tag-version
+git add package.json package-lock.json README.md
+git commit -m "发布轻传补丁版本"
+git push origin main
+```
+
+`patch` 递增修订号，发布新功能可换成 `minor`，发布新主版本可换成 `major`。项目的 `version` 脚本同步更新 README 的版本号和下载链接。推送后到 [Windows Release](https://github.com/discreamalize/LinkDrop/actions/workflows/release.yml) 查看进度。构建成功前，新链接暂不可用，可从[所有版本](https://github.com/discreamalize/LinkDrop/releases)下载上一版。
+
+- **正式发布**：`main` 的 `package.json` 版本号变更时，Actions 会在 Windows 上安装锁定的依赖、运行测试、构建 x64 便携包并生成 SHA-256。校验通过后为该提交创建版本标签和正式 Release，上传 ZIP 和 `SHA256SUMS.txt`。推送与项目版本匹配的 `v主版本.次版本.修订号` 标签也可触发发布，无需同时用两种方式。
+- **只试打包**：在工作流页面点 **Run workflow**。手动运行只生成保留 14 天的构建产物，不创建标签或 Release。项目版本保持不变的依赖调整也不会发布。
+- **失败处理**：查看失败步骤，临时网络问题可用 **Re-run failed jobs** 重试。若需要修复代码，提交修复后可为修复提交推送尚未使用的版本标签。已有 Release 不会被覆盖，若上传中断留下草稿，请先检查草稿和附件。
+
 ## 本地开发
 
 <details>

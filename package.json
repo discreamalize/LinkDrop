@@ -6,6 +6,7 @@
   "type": "module",
   "main": "desktop.cjs",
   "scripts": {
+    "version": "node scripts/update-downloads.mjs",
     "test:desktop": "node test/desktop.mjs",
     "format": "prettier --write src test *.cjs *.mjs vite.config.js index.html tsconfig.json",
     "build": "vue-tsc --noEmit && vite build",
