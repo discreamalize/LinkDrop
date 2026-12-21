@@ -1,7 +1,7 @@
 {
   "name": "linkdrop-lan",
   "productName": "LinkDrop",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "type": "module",
   "main": "desktop.cjs",

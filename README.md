@@ -8,9 +8,9 @@
 
 局域网直传 · 无需注册 · 手机免安装
 
-<a href="https://github.com/discreamalize/LinkDrop/releases/download/v0.3.0/LinkDrop-v0.3.0-Windows-x64.zip"><img src="docs/images/download-windows.svg" width="296" alt="直接下载轻传 v0.3.0 Windows x64 便携版 ZIP" /></a>
+<a href="https://github.com/discreamalize/LinkDrop/releases/download/v0.3.1/LinkDrop-v0.3.1-Windows-x64.zip"><img src="docs/images/download-windows.svg" width="296" alt="直接下载轻传 v0.3.1 Windows x64 便携版 ZIP" /></a>
 
-[**v0.3.0 ZIP**](https://github.com/discreamalize/LinkDrop/releases/download/v0.3.0/LinkDrop-v0.3.0-Windows-x64.zip) (141 MiB) · [所有版本](https://github.com/discreamalize/LinkDrop/releases) · [SHA-256](https://github.com/discreamalize/LinkDrop/releases/download/v0.3.0/SHA256SUMS.txt)
+[**v0.3.1 ZIP**](https://github.com/discreamalize/LinkDrop/releases/download/v0.3.1/LinkDrop-v0.3.1-Windows-x64.zip) · [所有版本](https://github.com/discreamalize/LinkDrop/releases) · [SHA-256](https://github.com/discreamalize/LinkDrop/releases/download/v0.3.1/SHA256SUMS.txt)
 
 [快速上手](#快速上手) · [双向传输](#双向传输) · [功能一览](#功能一览) · [常见问题](#常见问题)
 
@@ -22,7 +22,7 @@
 
 ## 快速上手
 
-1. **在电脑上打开轻传。** [下载 Windows x64 便携包](https://github.com/discreamalize/LinkDrop/releases/download/v0.3.0/LinkDrop-v0.3.0-Windows-x64.zip)，完整解压，打开 `LinkDrop` 文件夹，双击 `轻传.exe`。请保留同目录的其他文件，无需安装 Node.js。
+1. **在电脑上打开轻传。** [下载 Windows x64 便携包](https://github.com/discreamalize/LinkDrop/releases/download/v0.3.1/LinkDrop-v0.3.1-Windows-x64.zip)，完整解压，打开 `LinkDrop` 文件夹，双击 `轻传.exe`。请保留同目录的其他文件，无需安装 Node.js。
 2. **用手机扫码。** 手机和电脑连到同一个允许设备互访的局域网，电脑也可以接网线。用手机相机扫描电脑窗口左侧的二维码，在系统浏览器打开。
 3. **核对六位确认码。** 两端数字一致时，在电脑点击「允许连接」。手机出现「已连接电脑」后就能收发文件。
 
@@ -53,7 +53,7 @@
 
 ## 功能一览
 
-| 功能 | v0.3.0 支持范围 |
+| 功能 | v0.3.1 支持范围 |
 | --- | --- |
 | 局域网直传 | Windows x64 电脑与手机浏览器互传，无需外网或云盘。一次连接一台手机。 |
 | 批量传输 | 每批最多 100 个文件，每次连接累计最多 500 个。手机最多同时上传 3 个文件。 |
@@ -89,10 +89,10 @@
 <details>
 <summary><strong>如何验证下载的 Windows 压缩包？</strong></summary>
 
-当前便携版未做应用代码签名。请从本仓库的 [Releases](https://github.com/discreamalize/LinkDrop/releases/tag/v0.3.0) 下载 ZIP 和 `SHA256SUMS.txt`。在下载目录打开 PowerShell，运行以下命令，将输出与校验文件中的值逐位比较。
+当前便携版未做应用代码签名。请从本仓库的 [Releases](https://github.com/discreamalize/LinkDrop/releases/tag/v0.3.1) 下载 ZIP 和 `SHA256SUMS.txt`。在下载目录打开 PowerShell，运行以下命令，将输出与校验文件中的值逐位比较。
 
 ```powershell
-Get-FileHash .\LinkDrop-v0.3.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\LinkDrop-v0.3.1-Windows-x64.zip -Algorithm SHA256
 ```
 
 </details>
