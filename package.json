@@ -1,0 +1,33 @@
+{
+  "name": "linkdrop-lan",
+  "productName": "LinkDrop",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "main": "desktop.cjs",
+  "scripts": {
+    "test:desktop": "node test/desktop.mjs",
+    "format": "prettier --write src test *.cjs *.mjs vite.config.js index.html tsconfig.json",
+    "build": "vue-tsc --noEmit && vite build",
+    "start": "npm run build && electron .",
+    "test": "node --test test/*.test.mjs",
+    "pack": "npm run build && node pack.mjs"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "electron": "^43.3.0",
+    "esbuild": "^0.28.2",
+    "jsqr": "^1.4.0",
+    "lucide-vue-next": "^1.0.0",
+    "playwright-core": "^1.66.1",
+    "pngjs": "^7.0.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.4"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
